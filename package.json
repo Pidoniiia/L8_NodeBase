@@ -1,0 +1,23 @@
+{
+  "name": "l8_nodemodule",
+  "version": "1.0.0",
+  "description": "Лабораторная работа по Node.js модулям",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "hash": "node hash-passwords.js",
+    "os-info": "node os/index.js"
+  },
+  "keywords": ["node", "dotenv", "os", "bcrypt", "nodemon"],
+  "author": "Михаил",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "bcrypt": "^5.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
